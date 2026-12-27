@@ -1,3 +1,8 @@
+/*!
+* sweetalert2 v11.26.35
+* Released under the MIT License.
+*/
+
 /**
  * @license React
  * react-dom-client.production.js
